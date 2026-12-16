@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import {
-  ArrowDown, ArrowRight, ArrowUpRight, AtSign, BriefcaseBusiness, Check,
+  ArrowDown, ArrowUpRight, AtSign, BriefcaseBusiness, Check,
   Code2, Cpu, Database, Download, ExternalLink, Github, GraduationCap,
   Linkedin, Mail, MapPin, Menu, Moon, Network, Server, ShieldCheck,
   Sparkles, Sun, Terminal, Workflow, X, Zap,
