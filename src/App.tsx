@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
 import { motion, useReducedMotion, AnimatePresence } from 'framer-motion'
 import {
-  Activity, ArrowDown, ArrowUpRight, AtSign, Award, BriefcaseBusiness,
-  Check, Code2, Cpu, Database, Download, ExternalLink, FileCode2,
+  Activity, ArrowDown, ArrowUpRight, AtSign, Award,
+  Check, Code2, Cpu, Database, Download, ExternalLink,
   GitBranch, Github, Globe2, GraduationCap, Layers, Linkedin, Mail,
   MapPin, Menu, Moon, Network, Server, ShieldCheck, Sparkles, Sun,
-  Terminal, Workflow, X, Zap,
+  Terminal, Workflow, X,
 } from 'lucide-react'
 import { profile } from './config'
 
